@@ -3,11 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Nathan Philippe - Étudiant en 3ème année de BUT Informatique, à la recherche d'un stage de 16 semaines en développement (React, TypeScript, Java, Python).">
     <title>CV Nathan PHILIPPE | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="assets/icon.png">
-
 </head>
 <body>
 <div class="language-switcher">
@@ -16,28 +19,28 @@
     </a>
 </div>
 
-<div class="datetime-display" id="datetime"></div>
 <div id="location-badge" style="
     position: absolute;
-    top: 70px;            /* Juste sous la date */
-    right: 20px;          /* Aligné à droite */
-    z-index: 90;
-    background: rgba(255, 255, 255, 0.8);
-    padding: 5px 12px;
-    border-radius: 50px;
-    border: 1px solid var(--primary);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    font-size: 0.75rem;
+    top: 20px;
+    right: 20px;
+    z-index: 1001;
+    background: var(--glass);
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    border: 1px solid rgba(67, 97, 238, 0.2);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--primary);
-    display: none;        /* Caché tant qu'il n'y a pas d'info */
+    display: none;
     align-items: center;
     gap: 8px;
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
 ">
     <i class="fas fa-map-marker-alt" style="color: #e63946;"></i>
     <span id="current-location">Chargement...</span>
 </div>
+
 <nav class="navbar">
     <ul>
         <li><a href="#accueil" class="nav-link">Accueil</a></li>
@@ -58,13 +61,14 @@
             <span style="color: var(--primary); font-weight: 600; letter-spacing: 2px; text-transform: uppercase;">Portfolio de</span>
             <h1>Nathan PHILIPPE</h1>
             <p>
-                Je suis <strong>Nathan PHILIPPE</strong>, actuellement étudiant en 2ème année de <strong>BUT Informatique à l'IUT de Villeneuve d'Ascq</strong>.
-                Passionné par la création numérique, j'ai développé des compétences solides en <strong>Web</strong> et <strong>Java</strong>, notamment à travers la conception d'un jeu de  <strong>labyrinthe</strong> complet, disposant de plusieurs modes de jeu.
+                Je suis <strong>Nathan PHILIPPE</strong>, étudiant en 3ème année de <strong>BUT Informatique à l'IUT de Villeneuve d'Ascq</strong>.
+                Passionné par le développement d'applications et le web, j'ai renforcé mes compétences en <strong>React</strong>, <strong>TypeScript</strong> et <strong>Java</strong>, notamment lors d'un <strong>stage en laboratoire de recherche au Canada</strong> où j'ai conçu <em>City Explorer</em>, une application intégrant des <strong>APIs d'IA</strong>.
                 Cette rigueur, je la cultive également à travers la pratique de la <strong>musculation</strong>, qui m’enseigne discipline et persévérance au quotidien.
-                Alliant savoir-faire technique et autonomie, je recherche une <strong>alternance en développement d'applications dès septembre 2026</strong> pour mettre mon énergie au service de vos projets tout en perfectionnant mes compétences.
+                Pour valider mon diplôme, je recherche actuellement un <strong>stage de 16 semaines en développement</strong> afin de mettre mon énergie et mon autonomie au service de vos projets.
             </p>
             <div class="hero-btns">
-                <a href="assets/CvNathanPHILIPPE_Alternance_Internet.pdf" target="_blank" class="btn btn-outline"><i class="fas fa-download"></i> Mon CV</a>
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Me contacter</a>
+                <a href="assets/CvNathanPHILIPPE_Stage.pdf" target="_blank" class="btn btn-outline"><i class="fas fa-download"></i> Mon CV</a>
             </div>
         </div>
     </div>
@@ -85,8 +89,8 @@
                 <span style="color:var(--primary); font-weight:500;">IUT de Villeneuve d'Ascq</span>
                 <p>Formation professionnalisante en informatique orientée vers le développement d'applications.</p>
                 <ul>
-                    <li>Développement Java, Python, C.</li>
-                    <li>Bases de données (SQL, PostgreSQL).</li>
+                    <li>Développement Web (React, TypeScript, JavaScript) et logiciel (Java, Python, C).</li>
+                    <li>Bases de données (SQL, PostgreSQL, SQLite).</li>
                     <li>Gestion de projet Agile/Scrum.</li>
                 </ul>
             </div>
@@ -119,13 +123,15 @@
             <i class="fas fa-code" style="font-size:2rem; color:var(--primary); margin-bottom:1rem;"></i>
             <h3>Développement</h3>
             <div class="skill-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">JavaScript</span>
                 <span class="tech-tag">Java</span>
                 <span class="tech-tag">Python</span>
                 <span class="tech-tag">C</span>
                 <span class="tech-tag">HTML5</span>
                 <span class="tech-tag">CSS3</span>
                 <span class="tech-tag">JSP</span>
-                <span class="tech-tag">JavaScript</span>
             </div>
         </div>
 
@@ -135,6 +141,7 @@
             <div class="skill-tags">
                 <span class="tech-tag">MySQL</span>
                 <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">APIs REST & IA</span>
                 <span class="tech-tag">Git / GitHub</span>
                 <span class="tech-tag">VS Code</span>
                 <span class="tech-tag">IntelliJ</span>
@@ -164,6 +171,7 @@
                 <span class="tech-tag">Rigueur</span>
             </div>
         </div>
+
         <div class="skill-box">
             <i class="fas fa-language" style="font-size:2rem; color:var(--primary); margin-bottom:1rem;"></i>
             <h3>Langues</h3>
@@ -180,26 +188,30 @@
     <p class="section-subtitle">Mon parcours professionnel</p>
 
     <div class="timeline">
-        <div class="card" style="border-left: 5px solid #e63946;"> <img src="assets/canada.png" alt="Canada" class="card-logo" style="object-fit:cover;">
-
+        <div class="card" style="border-left: 5px solid #e63946;">
+            <img src="assets/canada.png" alt="Drapeau Canada" class="card-logo" style="object-fit:cover;">
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">Stage International (Développement d'applications)</span>
-                    <span class="date-badge" style="background:#ffebee; color:#e63946;">
-                        <i class="fas fa-plane-departure"></i> À venir (2026)
+                    <span class="card-title">Stage International — Développeur Web (React & IA)</span>
+                    <span class="date-badge">
+                        <i class="fas fa-globe-americas"></i> 2026
                     </span>
                 </div>
-                <span style="color:var(--primary); font-weight:500;">Valleyfield / Québec, Canada</span>
+                <span style="color:var(--primary); font-weight:500;">Laboratoire de recherche universitaire — Valleyfield / Québec, Canada</span>
                 <p>
-                    Opportunité de mobilité internationale validée pour mon stage de fin d'année au sein d'un laboratoire de recherche universitaire.
-                    Cette expérience immersive aura pour but de confronter mes compétences techniques à des méthodes de travail nord-américaines.
+                    Au sein d'un laboratoire de recherche universitaire, j'ai conçu et développé <strong>City Explorer</strong>, une application web d'aide à la décision immobilière. À partir d'une ville renseignée et des critères de recherche de logement de l'utilisateur, l'application exploite des <strong>APIs d'intelligence artificielle</strong> pour recommander le quartier le plus pertinent.
                 </p>
+                <ul>
+                    <li>Développement d'une interface interactive et réactive en <strong>React</strong>.</li>
+                    <li>Intégration et orchestration d'<strong>APIs d'IA</strong> et de services externes pour l'analyse et le matching des quartiers.</li>
+                    <li>Conception et interrogation de <strong>bases de données</strong> pour le stockage et le traitement des critères utilisateurs.</li>
+                </ul>
             </div>
         </div>
 
         <div class="card">
-             <img src="assets/chrono.jpg" alt="Logo Chronopost" class="card-logo">
-             <div class="card-content">
+            <img src="assets/chrono.jpg" alt="Logo Chronopost" class="card-logo">
+            <div class="card-content">
                 <div class="card-header">
                     <span class="card-title">Agent de tri (Intérim)</span>
                     <span class="date-badge">Juin - Juil 2025</span>
@@ -237,103 +249,118 @@
 
 <section id="projets" class="reveal">
     <h2 class="section-title">Réalisations</h2>
-    <p class="section-subtitle">Projets académiques et personnels</p>
+    <p class="section-subtitle">Projets professionnels, académiques et personnels</p>
 
     <div class="carousel-container">
-        <button class="slider-btn prev-btn" onclick="slideProjects(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn prev-btn" onclick="slideProjects(-1)" aria-label="Projet précédent"><i class="fas fa-chevron-left"></i></button>
 
         <div class="projects-wrapper" id="projects-wrapper">
-            <div class="project-card" onclick="openProject('labyrinthe')">
+            <div class="project-card" onclick="openProject('labyrinthe')" tabindex="0" role="button">
                 <img src="assets/labyrinthe.png" alt="Labyrinthe" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
                         <span class="tech-tag" style="font-size:0.7rem;">Java</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Universitaire</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">JavaFX</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">SAÉ</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">Labyrinthe</h3>
-                    <p>Jeu de labyrinthe avec génération procédurale et interface graphique JavaFX.</p>
+                    <p>Jeu de réflexion 2D avec génération procédurale de niveaux et plusieurs modes de jeu en JavaFX.</p>
                 </div>
             </div>
-            
-            <div class="project-card" onclick="openProject('toxie')">
+
+            <div class="project-card" onclick="openProject('cityexplorer')" tabindex="0" role="button">
+                <img src="assets/cityexplorer1.png" alt="City Explorer" class="project-img">
+                <div class="project-info">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
+                        <span class="tech-tag" style="font-size:0.7rem;">React</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">APIs IA</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Stage Canada</span>
+                    </div>
+                    <h3 style="margin-bottom:0.5rem;">City Explorer</h3>
+                    <p>Application web recommandant le quartier idéal d'une ville selon des critères de logement via des APIs d'IA.</p>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openProject('toxie')" tabindex="0" role="button">
                 <img src="assets/toxie.png" alt="Toxie" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
                         <span class="tech-tag" style="font-size:0.7rem;">TypeScript</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Universitaire</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Socket.io</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">SQLite</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">Toxie</h3>
-                    <p>Jeu multijoueur "Shoot 'em up" en temps réel avec architecture client-serveur.</p>
+                    <p>Jeu multijoueur "Shoot 'em up" temps réel avec serveur autoritaire, salons et classement en ligne.</p>
                 </div>
             </div>
-            
-            <div class="project-card" onclick="openProject('declic')">
-                <img src="assets/declic.png" alt="Declic" class="project-img">
+
+            <div class="project-card" onclick="openProject('declic')" tabindex="0" role="button">
+                <img src="assets/declic.png" alt="Déclic" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
                         <span class="tech-tag" style="font-size:0.7rem;">C#</span>
                         <span class="tech-tag" style="font-size:0.7rem;">Unity</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Personnel</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Game Jam</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">Déclic</h3>
-                    <p>Jeu d'aventure en 2D</p>
+                    <p>Jeu d'aventure 2D ponctué de mini-jeux interactifs, conçu et livré en équipe en 24 heures.</p>
                 </div>
             </div>
 
-            <div class="project-card" onclick="openProject('neontag')">
-                <img src="assets/neon.png" alt="Neon" class="project-img">
+            <div class="project-card" onclick="openProject('neontag')" tabindex="0" role="button">
+                <img src="assets/neon.png" alt="NeonTag" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
-                        <span class="tech-tag" style="font-size:0.7rem;">HTML/CSS/JS</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Personnel</span>
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
+                        <span class="tech-tag" style="font-size:0.7rem;">JavaScript</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Node.js</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Socket.io</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">NeonTag</h3>
-                    <p>Jeu 1vs1 en 2D</p>
+                    <p>Jeu de tir tactique 1vs1 en temps réel plongé dans l'obscurité avec synchronisation WebSockets.</p>
                 </div>
             </div>
 
-            <div class="project-card " onclick="openProject('echec')">
-                <img src="assets/echec.jpg" alt="Labyrinthe" class="project-img">
+            <div class="project-card" onclick="openProject('echec')" tabindex="0" role="button">
+                <img src="assets/echec.jpg" alt="Jeu d'Échecs" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
                         <span class="tech-tag" style="font-size:0.7rem;">Java</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Universitaire</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">POO</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Agile</span>
                     </div>
-                    <h3 style="margin-bottom:0.5rem;">Jeu d'Echec</h3>
-                    <p>Jeu d'échec sur terminal en java.</p>
+                    <h3 style="margin-bottom:0.5rem;">Jeu d'Échec</h3>
+                    <p>Moteur complet de jeu d'échecs sur terminal avec validation des coups et détection d'échec et mat.</p>
                 </div>
             </div>
 
-            <div class="project-card" onclick="openProject('sudoku')">
+            <div class="project-card" onclick="openProject('sudoku')" tabindex="0" role="button">
                 <img src="assets/sudoku.svg" alt="Sudoku" class="project-img contain">
-
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
                         <span class="tech-tag" style="font-size:0.7rem;">Python</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Personnel</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Backtracking</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">Perso</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">Solveur Sudoku</h3>
-                    <p>Algorithme capable de résoudre n'importe quelle grille de Sudoku.</p>
+                    <p>Algorithme récursif capable de résoudre quasi instantanément n'importe quelle grille valide.</p>
                 </div>
             </div>
 
-
-            <div class="project-card" onclick="openProject('ecoflix')">
+            <div class="project-card" onclick="openProject('ecoflix')" tabindex="0" role="button">
                 <img src="assets/ecoflix.png" alt="Ecoflix" class="project-img">
                 <div class="project-info">
-                    <div style="margin-bottom:0.5rem;">
-                        <span class="tech-tag" style="font-size:0.7rem;">HTML/CSS</span>
-                        <span class="tech-tag" style="font-size:0.7rem;">Projet Universitaire</span>
+                    <div style="margin-bottom:0.5rem; display:flex; flex-wrap:wrap; gap:5px;">
+                        <span class="tech-tag" style="font-size:0.7rem;">HTML5</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">CSS3</span>
+                        <span class="tech-tag" style="font-size:0.7rem;">UI/UX</span>
                     </div>
                     <h3 style="margin-bottom:0.5rem;">Ecoflix</h3>
-                    <p>Site vitrine responsive pour un service de covoiturage interne.</p>
+                    <p>Maquette responsive d'intranet de streaming éco-responsable réalisée sans framework CSS.</p>
                 </div>
             </div>
-
-
         </div>
 
-        <button class="slider-btn next-btn" onclick="slideProjects(1)"><i class="fas fa-chevron-right"></i></button>
+        <button class="slider-btn next-btn" onclick="slideProjects(1)" aria-label="Projet suivant"><i class="fas fa-chevron-right"></i></button>
     </div>
 
     <div class="more-projects">
@@ -350,7 +377,7 @@
         <div class="contact-info">
             <h3>Envoyez-moi un message</h3>
             <p>
-                Je suis ouvert aux opportunités d'alternance. N'hésitez pas à me contacter pour échanger sur mon profil !
+                Je suis actuellement à la recherche d'un <strong>stage de 16 semaines en développement</strong> pour conclure mon BUT Informatique. N'hésitez pas à me contacter pour échanger !
             </p>
 
             <div class="contact-links">
@@ -386,32 +413,32 @@
         </div>
     </div>
 </section>
-<button id="back-to-top" title="Retour en haut">
+
+<button id="back-to-top" title="Retour en haut" aria-label="Retour en haut">
     <i class="fas fa-arrow-up"></i>
 </button>
-<footer style="text-align: center; padding: 2rem; color: #888; font-size: 0.9rem; margin-top: 2rem;">
-    <p>&copy; 2025 Nathan Philippe. Tous droits réservés.</p>
-</footer>
-<div class="curtain-layer" id="curtain"></div>
 
+<footer style="text-align: center; padding: 2rem; color: #888; font-size: 0.9rem; margin-top: 2rem;">
+    <p>&copy; 2026 Nathan Philippe. Tous droits réservés.</p>
+</footer>
+
+<div class="curtain-layer" id="curtain"></div>
 
 <div class="project-modal" id="fullProjectModal">
     <div class="modal-layout">
-
-        <div class="modal-gallery-scroll" id="fullGallery">
-        </div>
+        <div class="modal-gallery-scroll" id="fullGallery"></div>
 
         <div class="modal-details">
-            <button class="close-btn-full" onclick="closeFullModal()">&times;</button>
+            <button class="close-btn-full" onclick="closeFullModal()" aria-label="Fermer">&times;</button>
 
             <span class="tech-tag" id="fullSubtitle">Catégorie</span>
             <h2 class="modal-big-title" id="fullTitle">Titre du Projet</h2>
 
             <div class="tech-tags" id="fullTags"></div>
 
-            <p class="modal-text-content" id="fullDesc">
+            <div class="modal-text-content" id="fullDesc">
                 Description...
-            </p>
+            </div>
 
             <div class="modal-btns">
                 <a href="#" target="_blank" class="btn btn-primary" id="modalLinkSite">
@@ -425,22 +452,9 @@
         </div>
     </div>
 </div>
-<script>
-    // 1. GADGET : HEURE
-    function updateDateTime() {
-        const now = new Date();
-        const options = {
-            weekday: 'long', year: 'numeric', month: 'long', day: 'numeric',
-            hour: '2-digit', minute: '2-digit', second: '2-digit'
-        };
-        const dateTimeString = now.toLocaleDateString('fr-FR', options);
-        const dtElement = document.getElementById('datetime');
-        if(dtElement) dtElement.textContent = dateTimeString;
-    }
-    updateDateTime();
-    setInterval(updateDateTime, 1000);
 
-    // 2. SCROLLSPY (Barre de nav active)
+<script>
+    // 1. SCROLLSPY (Barre de nav active)
     const sections = document.querySelectorAll("section");
     const navLinks = document.querySelectorAll(".nav-link");
 
@@ -449,7 +463,7 @@
         sections.forEach((section) => {
             const sectionTop = section.offsetTop;
             const sectionHeight = section.clientHeight;
-            if (pageYOffset >= sectionTop - sectionHeight / 3) {
+            if (window.scrollY >= sectionTop - sectionHeight / 3) {
                 current = section.getAttribute("id");
             }
         });
@@ -462,12 +476,12 @@
         });
     });
 
-    // 3. ANIMATION FADE-IN AU SCROLL (NOUVEAU)
+    // 2. ANIMATION FADE-IN AU SCROLL
     const reveals = document.querySelectorAll(".reveal");
 
     function revealOnScroll() {
         const windowHeight = window.innerHeight;
-        const elementVisible = 150; // Distance avant déclenchement
+        const elementVisible = 150;
 
         reveals.forEach((reveal) => {
             const elementTop = reveal.getBoundingClientRect().top;
@@ -477,14 +491,13 @@
         });
     }
     window.addEventListener("scroll", revealOnScroll);
-    // Déclencher une fois au chargement pour les éléments déjà visibles
     revealOnScroll();
 
-    // 4. BOUTON RETOUR EN HAUT (NOUVEAU)
+    // 3. BOUTON RETOUR EN HAUT
     const backToTopBtn = document.getElementById("back-to-top");
 
     window.addEventListener("scroll", () => {
-        if (window.scrollY > 300) { // Apparait après 300px de scroll
+        if (window.scrollY > 300) {
             backToTopBtn.classList.add("show");
         } else {
             backToTopBtn.classList.remove("show");
@@ -498,19 +511,19 @@
         });
     });
 
-    // 5. SMOOTH SCROLL (CORRIGÉ POUR LA MODALE)
+    // 4. SMOOTH SCROLL
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            if (this.classList.contains('btn')) return;
+            if (this.classList.contains('btn') && this.getAttribute('href') !== '#contact') return;
 
             e.preventDefault();
             const targetId = this.getAttribute('href');
             const targetSection = document.querySelector(targetId);
 
-            if(targetSection){
-                const offset = 15;
+            if (targetSection) {
+                const offset = 90;
                 const elementPosition = targetSection.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.pageYOffset - offset;
+                const offsetPosition = elementPosition + window.scrollY - offset;
 
                 window.scrollTo({
                     top: offsetPosition,
@@ -520,64 +533,74 @@
         });
     });
 
-    // 6. SLIDER INFINI FLUIDE (SANS AUTOPLAY)
+    // 5. SLIDER INFINI FLUIDE
     const wrapper = document.getElementById('projects-wrapper');
-    let isAnimating = false; // Sécurité anti-spam clic
+    let isAnimating = false;
 
     function slideProjects(direction) {
-        if (isAnimating) return;
+        if (isAnimating || !wrapper.firstElementChild) return;
         isAnimating = true;
 
-        const cardWidth = 340; // 320px (carte) + 20px (gap)
+        const cardWidth = wrapper.firstElementChild.offsetWidth + 20;
 
         if (direction === 1) {
-            // --- VERS LA DROITE (SUIVANT) ---
-            // 1. On active l'animation
             wrapper.style.transition = 'transform 0.5s ease-in-out';
-            // 2. On déplace visuellement
             wrapper.style.transform = `translateX(-${cardWidth}px)`;
 
-            // 3. Une fois l'animation finie (500ms)
             setTimeout(() => {
-                // On coupe l'animation pour faire la téléportation invisible
                 wrapper.style.transition = 'none';
-                // On remet le décalage à 0
                 wrapper.style.transform = 'translateX(0)';
-                // On déplace physiquement la première carte à la fin
                 wrapper.appendChild(wrapper.firstElementChild);
-
                 isAnimating = false;
             }, 500);
-
         } else {
-            // --- VERS LA GAUCHE (PRÉCÉDENT) ---
-            // 1. On coupe l'animation d'abord (très important)
             wrapper.style.transition = 'none';
-            // 2. On prend la dernière carte et on la met au début
             wrapper.prepend(wrapper.lastElementChild);
-            // 3. On la déplace instantanément hors champ à gauche pour pas qu'on la voie arriver
             wrapper.style.transform = `translateX(-${cardWidth}px)`;
 
-            // 4. Petit délai pour que le navigateur comprenne le changement
             setTimeout(() => {
-                // 5. On réactive l'animation
                 wrapper.style.transition = 'transform 0.5s ease-in-out';
-                // 6. On la fait glisser vers sa place (0)
                 wrapper.style.transform = 'translateX(0)';
 
                 setTimeout(() => {
                     isAnimating = false;
                 }, 500);
-            }, 50); // Petit délai de sécurité
+            }, 50);
         }
     }
 
-    // --- DONNÉES PROJETS (Mise à jour avec 2 liens) ---
+    // --- DONNÉES PROJETS ---
     const projectsData = {
+        'cityexplorer': {
+            title: "City Explorer",
+            subtitle: "Stage International — Canada",
+            tags: ["React", "TypeScript", "APIs IA", "APIs REST", "Bases de données"],
+            desc: `
+                <h4>Contexte et Objectifs</h4>
+                <p>Développé lors de mon stage au sein d'un laboratoire de recherche universitaire à Valleyfield (Québec, Canada), <strong>City Explorer</strong> est une application web d'aide à la recherche de logement. L'objectif était de permettre à un utilisateur de renseigner une ville cible ainsi que ses préférences de vie (budget, ambiance, commodités, transports...) afin d'identifier automatiquement le quartier le plus adapté à ses besoins.</p>
+                
+                <h4>Mon rôle</h4>
+                <p>J'ai participé à l'architecture et au développement complet de l'application web : création de l'interface utilisateur en React, connexion aux bases de données et orchestration des appels vers des APIs d'intelligence artificielle pour analyser et croiser les critères avec les données urbaines.</p>
+                
+                <h4>Compétences mobilisées</h4>
+                <ul>
+                    <li><strong>Hard skills :</strong> Développement front-end moderne avec React et TypeScript, intégration d'APIs d'intelligence artificielle, requêtage et gestion de bases de données.</li>
+                    <li><strong>Soft skills :</strong> Autonomie dans un environnement de recherche, adaptation aux méthodes de travail nord-américaines et communication technique.</li>
+                </ul>
+
+                <h4>Analyse réflexive</h4>
+                <p><strong>Ce que j'ai appris :</strong> Cette expérience m'a appris à structurer une application React modulaire autour de flux de données asynchrones complexes et à exploiter concrètement des APIs d'IA pour produire des recommandations pertinentes.<br><br>
+                <strong>Difficultés rencontrées :</strong> L'harmonisation des réponses renvoyées par les différentes APIs et leur mise en cohérence avec les données stockées en base ont nécessité un travail rigoureux de normalisation et de gestion des erreurs côté front-end.</p>
+            `,
+            site: "",
+            github: "",
+            images: ["assets/cityexplorer1.png", "assets/cityexplorer2.png", "assets/cityexplorer3.png"]
+        },
+
         'labyrinthe': {
             title: "Le Labyrinthe",
             subtitle: "Projet Universitaire (SAÉ)",
-            tags: ["Java","JavaFX", "HTML","CSS","Algorithme", "MVC"],
+            tags: ["Java", "JavaFX", "HTML", "CSS", "Algorithme", "MVC"],
             desc: `
                 <h4>Contexte et Objectifs</h4>
                 <p>Réalisé dans le cadre d'une SAÉ en groupe de 5 étudiants sur deux mois, ce projet avait pour but de concevoir un jeu de réflexion en 2D. Notre objectif principal était de générer des labyrinthes de manière dynamique et de proposer plusieurs modes de jeu, comme un mode progression ou un contre-la-montre.</p>
@@ -596,10 +619,10 @@
                 <strong>Difficultés rencontrées :</strong> La génération d'un labyrinthe toujours "résoluble" a représenté un véritable défi algorithmique. J'ai pu surmonter ce problème en étudiant et en appliquant le principe du backtracking.</p>
             `,
             site: "https://labyrintheweb.netlify.app/",
-            github:"",
+            github: "",
             images: ["assets/labyrinthe.png", "assets/biome_plaine.png"]
         },
-        
+
         'declic': {
             title: "Déclic",
             subtitle: "Projet Personnel (Game Jam)",
@@ -624,13 +647,13 @@
             site: "",
             github: "",
             download: "https://trixprod.itch.io/declic000",
-            images: ["assets/declic.png","assets/declic1.png","assets/declic2.png","assets/declic3.png","assets/declic4.png"]
+            images: ["assets/declic.png", "assets/declic1.png", "assets/declic2.png", "assets/declic3.png", "assets/declic4.png"]
         },
 
         'neontag': {
             title: "NeonTag",
             subtitle: "Projet Personnel",
-            tags: ["JavaScript", "HTML5 Canvas", "Game Design"],
+            tags: ["JavaScript", "Node.js", "Socket.io", "HTML5 Canvas"],
             desc: `
                 <h4>Contexte et Objectifs</h4>
                 <p>NeonTag est un jeu de tir tactique en 1 contre 1 jouable sur navigateur. L'objectif de ce projet personnel était de créer une mécanique de furtivité totale où les joueurs sont plongés dans le noir, tout en me formant de manière autonome aux technologies réseau en temps réel.</p>
@@ -650,8 +673,9 @@
             `,
             site: "https://neontag.onrender.com/",
             github: "https://github.com/Nathan-Philippe/NeonTag",
-            images: ["assets/neon.png","assets/attenteTag.png","assets/partieTag.png"]
+            images: ["assets/neon.png", "assets/attenteTag.png", "assets/partieTag.png"]
         },
+
         'ecoflix': {
             title: "Ecoflix",
             subtitle: "Projet Universitaire",
@@ -675,9 +699,9 @@
             `,
             site: "https://nathan-philippe.github.io/Ecoflix/",
             github: "https://github.com/Nathan-Philippe/Ecoflix",
-            images: ["assets/ecoflix.png", "assets/accueilEco.png","assets/contactEco.png"]
+            images: ["assets/ecoflix.png", "assets/accueilEco.png", "assets/contactEco.png"]
         },
-        
+
         'echec': {
             title: "Jeu d'Échec",
             subtitle: "Projet Universitaire",
@@ -699,11 +723,11 @@
                 <p><strong>Ce que j'ai appris :</strong> J'ai mesuré toute la puissance de l'héritage et du polymorphisme en POO, qui nous ont permis de factoriser énormément de code pour les différentes pièces de l'échiquier.<br><br>
                 <strong>Avec le recul :</strong> La gestion des états du plateau était complexe. Si c'était à refaire, j'imposerais la création de tests unitaires dès le premier jour pour éviter les régressions que nous avons subies en milieu de semaine.</p>
             `,
-            site: "", 
+            site: "",
             github: "https://github.com/Nathan-Philippe/Echec",
             images: ["assets/echec.jpg"]
         },
-        
+
         'sudoku': {
             title: "Sudoku Solver",
             subtitle: "Projet Personnel",
@@ -751,36 +775,35 @@
                 <p><strong>Ce que j'ai appris :</strong> J'ai découvert les véritables défis du développement réseau. J'ai compris l'importance de faire tourner la logique métier côté serveur pour éviter la triche, et de laisser au client le simple rôle d'afficheur (rendu).<br><br>
                 <strong>Difficultés rencontrées :</strong> La synchronisation de la pause entre plusieurs joueurs a été un réel défi technique. Je l'ai résolu en implémentant un système de "vote" côté serveur et en suspendant temporairement les calculs physiques de la boucle d'Update.</p>
             `,
-            site: "", // Mets un lien si le jeu est hébergé quelque part !
+            site: "",
             github: "https://gitlab.univ-lille.fr/jsae/2025-2026/projets/groupe-h/equipe-2/equipe-2",
-            images: ["assets/toxie2.png", "assets/toxie3.png", "assets/toxie4.png", "assets/toxie5.png", "assets/toxie6.png", "assets/toxie7.png", "assets/toxie8.png"] // N'oublie pas de mettre des captures d'écran dans tes assets !
+            images: ["assets/toxie2.png", "assets/toxie3.png", "assets/toxie4.png", "assets/toxie5.png", "assets/toxie6.png", "assets/toxie7.png", "assets/toxie8.png"]
         }
     };
 
     function openProject(id) {
         const data = projectsData[id];
-        if(!data) return;
+        if (!data) return;
 
         const curtain = document.getElementById('curtain');
         const modal = document.getElementById('fullProjectModal');
 
+        curtain.style.display = "block";
         curtain.style.zIndex = 10000;
 
-        // 1. RIDEAU MONTE
-        curtain.classList.add('cover');
-        document.body.classList.add('no-scroll');
+        setTimeout(() => {
+            curtain.classList.add('cover');
+            document.body.classList.add('no-scroll');
+        }, 10);
 
-        // 2. CHANGEMENT DE CONTENU (pendant que c'est caché)
         setTimeout(() => {
             document.getElementById('fullTitle').textContent = data.title;
             document.getElementById('fullSubtitle').textContent = data.subtitle;
             document.getElementById('fullDesc').innerHTML = data.desc;
 
-            // --- GESTION DES BOUTONS ---
             const btnSite = document.getElementById('modalLinkSite');
             const btnGithub = document.getElementById('modalLinkGithub');
 
-            // 1. Gestion du bouton "Voir le site"
             if (data.site && data.site !== "") {
                 btnSite.style.display = "inline-flex";
                 btnSite.href = data.site;
@@ -788,84 +811,87 @@
                 btnSite.style.display = "none";
             }
 
-            // 2. Gestion du bouton Secondaire (GitHub OU Télécharger)
-
             btnGithub.innerHTML = 'Code Source <i class="fab fa-github"></i>';
             btnGithub.removeAttribute('download');
 
             if (data.github && data.github !== "") {
                 btnGithub.style.display = "inline-flex";
                 btnGithub.href = data.github;
-
             } else if (data.download && data.download !== "") {
                 btnGithub.style.display = "inline-flex";
                 btnGithub.href = data.download;
                 btnGithub.innerHTML = 'Télécharger <i class="fas fa-download"></i>';
-
-                if(!data.download.startsWith('http')) {
+                if (!data.download.startsWith('http')) {
                     btnGithub.setAttribute('download', '');
                 }
             } else {
                 btnGithub.style.display = "none";
             }
 
-            // Tags
             const tagsDiv = document.getElementById('fullTags');
             tagsDiv.innerHTML = data.tags.map(t => `<span class="tech-tag">${t}</span>`).join('');
 
-            // Galerie
             const gallery = document.getElementById('fullGallery');
             gallery.innerHTML = "";
             data.images.forEach(media => {
-                // Si le nom du fichier se termine par .mp4 ou .webm, on crée une vidéo
                 if (media.endsWith('.mp4') || media.endsWith('.webm')) {
                     gallery.innerHTML += `<video src="${media}" class="modal-img-full" controls autoplay muted loop style="object-fit: cover;"></video>`;
                 } else {
-                    // Sinon, on crée une image classique
-                    gallery.innerHTML += `<img src="${media}" class="modal-img-full" alt="Projet">`;
+                    gallery.innerHTML += `<img src="${media}" class="modal-img-full" alt="${data.title}">`;
                 }
             });
             gallery.scrollTop = 0;
 
-            // 3. AFFICHER LA MODALE
             modal.classList.add('active');
-
-            // 4. RIDEAU DESCEND
             curtain.classList.remove('cover');
 
-            // --- LE FIX EST ICI ---
-            // Puis on envoie le rideau en arrière-plan (-1) pour qu'il ne gêne pas les clics
             setTimeout(() => {
                 curtain.style.zIndex = -1;
                 curtain.style.display = "none";
             }, 800);
-
         }, 800);
     }
+
     function closeFullModal() {
         const curtain = document.getElementById('curtain');
         const modal = document.getElementById('fullProjectModal');
 
-        // On remet le rideau au premier plan AVANT de lancer l'animation
         curtain.style.display = "block";
         curtain.style.zIndex = 10000;
 
-        // 1. LE RIDEAU REMONTE POUR CACHER LA MODAL
         setTimeout(() => {
             curtain.classList.add('cover');
         }, 10);
 
-        // 2. UNE FOIS CACHÉ, ON FERME LA MODAL
         setTimeout(() => {
             modal.classList.remove('active');
             document.body.classList.remove('no-scroll');
-
-            // 3. LE RIDEAU REDESCEND
             curtain.classList.remove('cover');
-        }, 800); // 800ms + le petit délai
+
+            setTimeout(() => {
+                curtain.style.zIndex = -1;
+                curtain.style.display = "none";
+            }, 800);
+        }, 800);
     }
 
-    // 7. LOCALISATION SÉCURISÉE (JSONBIN)
+    // Fermeture modale via touche Échap & ouverture via clavier sur les cartes
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.getElementById('fullProjectModal').classList.contains('active')) {
+            closeFullModal();
+        }
+    });
+
+    document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                card.click();
+            }
+        });
+    });
+
+    // 6. LOCALISATION SÉCURISÉE (JSONBIN)
     function updateLocation() {
         const binId = '6943dd3243b1c97be9f6da61';
 
@@ -876,9 +902,8 @@
             })
             .then(data => {
                 const ville = data.record.location;
-
                 const locElement = document.getElementById('current-location');
-                if(locElement && ville) {
+                if (locElement && ville) {
                     locElement.textContent = ville;
                     document.getElementById('location-badge').style.display = 'flex';
                 }
